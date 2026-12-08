@@ -26,10 +26,9 @@ Built as a homework project for the Programming 3 course.
 ```
 src/
   wallet/   app code (Main, WalletApp GUI, WalletManager, WalletData,
-            Transaction, Transfer, Category, FileManager, StatisticsManager, enums)
+            Record, Transfer, Category, FileManager, StatisticsManager, enums)
   tests/    JUnit 5 tests
 docs/       class diagram
-```
 
 ## Class diagram
 
